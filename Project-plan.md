@@ -1,8 +1,8 @@
-##PURPOSE OF THE STUDY
+# PURPOSE OF THE STUDY
   To constrain the metabolic contributions from uncultivated groups in the nGOM during periods of low DO.
   (Marine Group II Euryarchaeota, SAR406, SAR202, Parcubacteria, Peregrinibacteria, ACD39 and PAUC34f).
   
-##Data divided into:
+# Data divided into:
   #Metagenomics - Illumina HiSeq 2000
         SRX2209184: Metagenomics of GOM dead zone: site D1 - Shotgun libraries 2x100 bp
         SRX2209191: Metagenomics of GOM dead zone: site E4 - Shotgun libraries 2x100 bp
@@ -10,13 +10,13 @@
         SRX2209192: Metatranscriptomics of GOM dead zone: site D1 -  Libraries 2x100 bp
         SRX2209187: Metatranscriptomics of GOM dead zone: site E4 - ibraries 2x100 bp
         
-  ##Data origins:
+# Data origins:
     Six samples representing hypoxic (n = 4) and oxic (n = 2) dissolved oxygen (DO) concentrations were picked from among those
     previously reported (https://ami-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.12853) at stations D1, D2, D3, E2, E2A,
     and E4. DO, nutrient collection and nucleid acids were collected at these six stations: 10 liters of seawater collected anf filtered
     with a peristaltic pump. DNA and RNA were extracted directly off the filter. Protocol described by Gillies et al.
   
-##What would be the main steps you need to take?
+# Main steps of the original study
   1. Illumina HiSeq 2000 chemistry - generate 100 bp, paired-end reads. This is for sequencing, assembly and binning. 
   2. Scythe to quality trim the DNA sequencing reads.
   3. All six samples are to be pooled, assembled, and binned using the previous methods.
@@ -40,7 +40,7 @@
     RNA coverage rank, residuals for each bin or gene calculated from the identity.
   18. nrfA assessment
 
-##Extra analysis for higher grade (some redudant)
+## Extra analysis for higher grade (some redudant)
         #Abundance of different organisms/bins
         #Refine taxonomic ID of assembled genomes
         #Metabolic pathway reconstructions for chosen bins
@@ -49,9 +49,9 @@
         #Comparative genomics of bins
         #Ortholog gene clustering of bins
 
-##Proposed software
+# Proposed software
         #FastQC for reading quality control -> https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
-              #Trimmomatic for Reads preprocessing -> http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
+        #Trimmomatic for Reads preprocessing -> http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
               #Canu / SOAPdenovo / Spades / Megahit (THIS IS FOR LARGE AND COMPLEX METAGONIMICS NGS READS)/ Pilon,, RepatMasker, Trinity... all for DNA assembly -> https://github.com/voutcn/megahit
               #QUAST / MUMmerplot for assembly evaluation -> http://quast.sourceforge.net/docs/manual.html
         #Metbat for binning -> https://bitbucket.org/berkeleylab/metabat/wiki/Home
@@ -65,8 +65,9 @@
         #DESeq2 for expression analyses -> https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf
               #IGV / Artemis Comparison Tool (ACT) for visualization of the genomes -> http://software.broadinstitute.org/software/igv/userguide
 
-##Estimated duration of analysis
+# Estimated duration of analysis
     #FastQC - 15 min
+    #Trimmomatic - 1 hour (for the RNA sequences)
     #Metabat - 30 min
     #CheckM - 2 hours
     #Quast - 45 min
@@ -75,7 +76,7 @@
     #BWA - 4-6 hours -> Limiting analysis time-wise!
     #Deseq2 - variable -> ???
     
-##DATA MANAGEMENT PLAN
+# DATA MANAGEMENT PLAN
     #Data and code separated. Code in a repository with version control. Small data files (final results, figures and text)
     can be included in the repository, but never big data files.
     #Data files should have unique and informative names in the format: XXX_name_name when required. Read files named as their SRA accessions.
