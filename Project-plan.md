@@ -6,7 +6,7 @@
   #Oxic - D1:
     SRR4342129 - metagenomics (DNA)
     SRR4342137 - metatranscriptomics (RNA)
-  # Hypoxic - D3
+  #Hypoxic - D3
     SRR4342133 - metagenomics (DNA)
     SRR4342139 - metatranscriptomics (RNA)
             
