@@ -167,6 +167,11 @@ From these text files we can run an R script by merging all of them into a csv c
 
 Most of the genes are not being expressed by most bins, however some of these bins are highly expressed and if we were to move forward in our analyses those would be the ones we would care about.
 
+It is easier to see when zooming on a particular bin what the gene expression results truly are:
+
+![image](https://github.com/maserez/Genome-Analysis/assets/129284184/5ab51a9a-f52e-4cff-98d7-81c645f9187e)
+
+
 
 ## PHYLOGENY
 In addition to gene expression analysis, a phylogenetic analysis was performed to investigate the evolutionary relationships between the microbial organisms present in the ¡ samples. PhyloPhlan was employed for this purpose. It utilizes a set of marker genes present in the genomes of different organisms to construct a phylogenetic tree that shows their evolutionary relationships.
