@@ -157,9 +157,10 @@ The input files for HTSeq were “.gff” files corresponding to each bin from p
 
 ![image](https://github.com/maserez/Genome-Analysis/assets/129284184/96afe6a6-ca0c-4797-9689-5eb73947e155)
 
-From these text files a confusion matrix could be built to later run deseq and obtain information on differential expression across sampling sites. This confusion matrix would consist of a conditions.csv and a count_matrix.csv
+From these text files we can run an R script by merging all of them into a csv count_matrix.csv (getting rid of summary at the end). All differentially expressed genes will represent potential adaptations of these microbial communities to low DO environments, providing insights into their strategies for survival and maintenance of metabolic activities.
 
-All differentially expressed genes (if any) will represent potential adaptations of thse microbial communities to low DO environments, providing insights into their strategies for survival and maintenance of metabolic activities.
+![80dd2490-d447-42a1-8893-1f730d01da06](https://github.com/maserez/Genome-Analysis/assets/129284184/00c85067-f7b4-47d2-bc25-4599f982e8e3)
+
 
 ## PHYLOGENY
 In addition to gene expression analysis, a phylogenetic analysis was performed to investigate the evolutionary relationships between the microbial organisms present in the ¡ samples. PhyloPhlan was employed for this purpose. It utilizes a set of marker genes present in the genomes of different organisms to construct a phylogenetic tree that shows their evolutionary relationships.
