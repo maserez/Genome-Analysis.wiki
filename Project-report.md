@@ -1,3 +1,7 @@
+# Genome-Analysis
+## PURPOSE OF THE STUDY
+  To constrain the metabolic contributions from uncultivated groups in the nGOM during periods of low DO.
+
 We start off with 2 sets of RNA sequences: **SRR4342137.1** & **SRR4342137.2** (taken from _D1_) and **SRR4342139.1** & **SRR4342139.2** (taken from _D3_); and 2 sets of DNA sequences: **SRR4342129.1** & **SRR4342129.2** (taken from _D1_) and **SRR4342133.1** & **SRR4342133.2** (taken from _D3_). These “.1” and “.2” refer to paired end reads and identify the respective forward and reverse.
 
 ## ASSESSMENT OF QUALITY
@@ -160,6 +164,8 @@ The input files for HTSeq were “.gff” files corresponding to each bin from p
 From these text files we can run an R script by merging all of them into a csv count_matrix.csv (getting rid of summary at the end). All differentially expressed genes will represent potential adaptations of these microbial communities to low DO environments, providing insights into their strategies for survival and maintenance of metabolic activities.
 
 ![80dd2490-d447-42a1-8893-1f730d01da06](https://github.com/maserez/Genome-Analysis/assets/129284184/00c85067-f7b4-47d2-bc25-4599f982e8e3)
+
+Most of the genes are not being expressed by most bins, however some of these bins are highly expressed and if we were to move forward in our analyses those would be the ones we would care about.
 
 
 ## PHYLOGENY
