@@ -18,11 +18,11 @@
     normal levels of oxygen. This difference in oxygen levels significantly impacts the characteristics and behaviors of the organisms within these samples.
   
 ## What would be the main steps you need to take?
-1. Quality control of the trimmed DNA sequences.
+1. Quality control of the trimmed DNA sequences as well as the raw (untrimmed) RNA sequences
 2. Trimming raw RNA sequences: cleaning up raw RNA sequence data (unwanted sequences such as adapters, low-quality bases, and undetermined bases) to ensure accuracy in the downstream analysis.
-3. Quality control of the trimmed RNA sequences.
+3. Quality control of the trimmed RNA sequences and comparison between the trimmed and the untrimmed results.
 4. Assembly of the already trimmed metagenomic (DNA) data: processed DNA sequences are assembled into longer contiguous sequences named contigs - helps in reconstructing the original genomic sequences of the organisms present in the sample.
-5. Binning:grouping assembled sequences (contigs) into sets that belong to the same genome based on various characteristics: sequence composition, coverage pattern...
+5. Binning:grouping assembled sequences (contigs) into sets that belong to the same genome based on various characteristics such as coverage pattern...
 6. Completeness and contamination analysis: assessing the quality of the assembled genomes. Completeness checks how much of the expected genome is present in the assembled sequences. Contamination analysis identifies any sequences that might have originated from different genomes.
 7. Functional annotation of the assembled sequences:  predicting and assigning biological functions to the genes present in the assembled sequences. Includes the identification of coding sequences, rRNA, tRNA, and other functional elements.
 8. Alignment of sequences: sequenced reads are mapped back to the assembled contigs or reference genome. Allows for the identification of the location of each read in the genome, which can be used for various downstream analyses (gene expression).
